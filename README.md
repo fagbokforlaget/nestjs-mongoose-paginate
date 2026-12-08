@@ -1,5 +1,12 @@
 # nestjs-mongoose-paginate
 
+> [!CAUTION]
+> **This repository has been archived and is no longer actively maintained.**
+> 
+> The code is preserved here in a read-only state for reference.
+
+----
+
 A pagination, filtering and sorting lib for nestjs v8(for v7 please use < v1.1) using mongoose orm
 
 # Usage
